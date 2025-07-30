@@ -18,7 +18,7 @@ public class CourseService {
 
 
     public List<Course> getRecommendedCourses() {
-        //return courseRecommender.recommendedCourses();
-        return secCourseRecommender.recommendedCourses();
+        if(courseRecommender!=null) return courseRecommender.recommendedCourses();
+        else return secCourseRecommender.recommendedCourses();
     }
 }
