@@ -13,9 +13,18 @@ public class CourseRecommenderApp {
 	}
 
 	@Bean
-	public CommandLineRunner run(CourseService courseService) {
+	public CommandLineRunner run(CourseService courseServiceConstructor, CourseServiceSetter courseServiceSetter,CourseServiceByName courseServiceByName) {
 		return args -> {
-			for (Course course : courseService.getRecommendedCourses()) {
+			System.out.println("Constructor Injection:");
+			for (Course course : courseServiceConstructor.getRecommendedCourses()) {
+				System.out.println("Recommended: " + course.getTitle());
+			}
+			System.out.println("\nSetter Injection with Qualifier:" );
+			for (Course course : courseServiceSetter.getRecommendedCourses()) {
+				System.out.println("Recommended: " + course.getTitle());
+			}
+			System.out.println("\nField Injection by name:");
+			for (Course course : courseServiceByName.getRecommendedCourses()) {
 				System.out.println("Recommended: " + course.getTitle());
 			}
 		};
