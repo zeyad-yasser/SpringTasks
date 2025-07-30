@@ -1,0 +1,18 @@
+package com.sumerge.courserecommender;
+
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.stereotype.Service;
+
+import java.util.List;
+
+@Service
+public class CourseServiceByName {
+    @Autowired
+    public CourseRecommender physicsCourseRecommender;
+
+    List<Course> getRecommendedCourses()
+    {
+        return physicsCourseRecommender.recommendedCourses();
+    }
+
+}
