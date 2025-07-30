@@ -18,6 +18,7 @@ public class CourseService {
 
 
     public List<Course> getRecommendedCourses() {
-        return courseRecommender.recommendedCourses();
+        //return courseRecommender.recommendedCourses();
+        return secCourseRecommender.recommendedCourses();
     }
 }
