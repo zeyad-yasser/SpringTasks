@@ -4,7 +4,8 @@ import org.springframework.boot.CommandLineRunner;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 import org.springframework.context.annotation.Bean;
-
+import com.sumerge.beanManagement.ai_recommender_lib.*;
+import com.sumerge.beanManagement.ai_recommender_lib.CourseRecommender;
 
 
 @SpringBootApplication
@@ -13,7 +14,7 @@ public class CourseRecommenderApp {
 	public static void main(String[] args) {
 		SpringApplication.run(CourseRecommenderApp.class, args);
 
-		CourseRecommender recommender = new AiCourseRecommender();
+		CourseRecommender recommender = new AiCourseRecomender();
 		System.out.println(recommender.recommendedCourses());
 
 	}
