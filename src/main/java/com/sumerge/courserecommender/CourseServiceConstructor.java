@@ -4,10 +4,10 @@ import org.springframework.stereotype.Service;
 import java.util.List;
 
 @Service
-public class CourseService {
+public class CourseServiceConstructor {
      CourseRecommender courseRecommender;
     // Here is the point of injection
-    public CourseService(CourseRecommender courseRecommender)  {
+    public CourseServiceConstructor(CourseRecommender courseRecommender)  {
         this.courseRecommender = courseRecommender;
     }
 
