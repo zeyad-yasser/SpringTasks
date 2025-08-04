@@ -3,7 +3,7 @@ package com.sumerge.courserecommender;
 import org.springframework.stereotype.Service;
 import java.util.List;
 
-@Service
+//@Service
 public class CourseServiceConstructor {
      CourseRecommender courseRecommender;
     // Here is the point of injection

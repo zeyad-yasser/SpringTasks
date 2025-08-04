@@ -7,7 +7,7 @@ import java.util.List;
 
 @Service
 public class CourseServiceByName {
-    @Autowired
+    //@Autowired
     private CourseRecommender physicsCourseRecommender;
 
     List<Course> getRecommendedCourses()

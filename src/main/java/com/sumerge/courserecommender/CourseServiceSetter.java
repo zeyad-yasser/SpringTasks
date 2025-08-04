@@ -5,12 +5,12 @@ import org.springframework.beans.factory.annotation.Qualifier;
 import org.springframework.stereotype.Service;
 
 import java.util.List;
-@Service
+//@Service
 public class CourseServiceSetter {
     CourseRecommender courseRecommender;
 
     //@Qualifier("physicsCourseRecommender")
-    @Autowired
+    //@Autowired
     public void setCourseRecommender(@Qualifier("physicsCourseRecommender") CourseRecommender courseRecommender) {
         this.courseRecommender = courseRecommender;
     }
