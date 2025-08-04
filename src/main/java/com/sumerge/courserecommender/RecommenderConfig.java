@@ -16,10 +16,10 @@ public class RecommenderConfig {
     public CourseRecommender physicsCourseRecommender(){
         return  new physicsCourseRecommender();
     }
-    @Bean
-    @Qualifier("aiCourseRecommender")
+    //@Bean
+    @Qualifier("AiCourseRecommender")
     public CourseRecommender aiCourseRecommender() {
-        return new aiCourseRecommender();
+        return new AiCourseRecommender();
     }
 
 }
