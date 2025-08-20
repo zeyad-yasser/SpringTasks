@@ -1,4 +1,4 @@
-package com.sumerge.courserecommender;
+package com.sumerge.courserecommender.model;
 
 public class Course {
     private String title;
